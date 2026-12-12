@@ -1,0 +1,24 @@
+{
+ "model": "claude-sonnet",
+ "summary": "In this sermon, James tells the story of his life: a childhood prayer without real faith, years of drugs and partying, and a night of despair when God's people took him in and showed him a loving Jesus. He recounts God leading him to Australia and rescuing him there, including from drowning. The sermon says his life was built by God's grace, not his own strength, and invites listeners to rely on God too.",
+ "title": "How God Saved Me From Myself",
+ "topical": true,
+ "topics": [
+  "God's Love and Mercy",
+  "God's Sovereignty"
+ ],
+ "sections": [
+  {
+   "topic": "Sin and Temptation",
+   "start": 143,
+   "end": 289,
+   "note": "Turning away from God into drugs, partying and destruction"
+  },
+  {
+   "topic": "Following Jesus",
+   "start": 691,
+   "end": 1160,
+   "note": "Obeying the call to Australia and trusting God through chaos"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "model": "claude-sonnet",
+ "summary": "In this sermon, James teaches that every believer is in a war between flesh and spirit, and that the flesh grows when fed and weakens when starved. Drawing on Galatians 5 and other passages, he sets out habits including daily prayer, fasting, daily time in God's word, worship and godly relationships. Listeners are called to choose daily which voice to feed and to take one step at a time as the Spirit guides.",
+ "topical": true,
+ "topics": [
+  "Spiritual Warfare",
+  "Spiritual Growth"
+ ],
+ "sections": [
+  {
+   "topic": "Prayer",
+   "start": 146,
+   "end": 425,
+   "note": "Daily prayer as dependence on God that weakens the flesh"
+  },
+  {
+   "topic": "Fasting",
+   "start": 425,
+   "end": 689,
+   "note": "Fasting food to submit the flesh and expose idols"
+  },
+  {
+   "topic": "The Bible",
+   "start": 689,
+   "end": 968,
+   "note": "Daily Scripture renews the mind and answers temptation"
+  },
+  {
+   "topic": "Worship",
+   "start": 968,
+   "end": 1259,
+   "note": "Worship refocuses the heart upward and shrinks our problems"
+  },
+  {
+   "topic": "The Local Church",
+   "start": 1259,
+   "end": 1550,
+   "note": "Godly relationships and fellowship keep believers burning"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "model": "claude-sonnet",
+ "summary": "In this sermon, James teaches that no one can be perfect because only Jesus lived up to God's standard, and that we are covered by grace through his death. Looking at Judas and Peter in Matthew 26, he shows Jesus meeting their failures with presence rather than rejection, and he distinguishes shame, which is not from God, from conviction. Listeners are urged to stop beating themselves up when they slip and to seek God's presence for its own sake.",
+ "topical": true,
+ "topics": [
+  "Grace",
+  "Assurance of Salvation"
+ ],
+ "sections": [
+  {
+   "topic": "Sin and Temptation",
+   "start": 458,
+   "end": 618,
+   "note": "Shame versus conviction, Eden, and Paul's struggle with sin"
+  },
+  {
+   "topic": "Seeking God",
+   "start": 809,
+   "end": 929,
+   "note": "Seeking God's presence for its own sake, not for use"
+  }
+ ]
+}

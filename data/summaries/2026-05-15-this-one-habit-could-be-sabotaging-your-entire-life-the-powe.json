@@ -1,0 +1,28 @@
+{
+ "model": "claude-sonnet",
+ "summary": "In this sermon on the power of words, James looks at how we misuse our mouths through cursing, profanity and harsh speech, and how to respond in anger, anxiety and irritation. He points to James 3, Ephesians 4:29 and Philippians 4:6, and urges listeners to speak words that are good, helpful and encouraging. He also answers questions on venting, repentance and avoiding gossip at work.",
+ "topical": true,
+ "topics": [
+  "Our Words"
+ ],
+ "sections": [
+  {
+   "topic": "Anxiety and Peace",
+   "start": 532,
+   "end": 692,
+   "note": "Responding to anxiety by praying and giving thanks, Philippians 4:6"
+  },
+  {
+   "topic": "Repentance",
+   "start": 1790,
+   "end": 1944,
+   "note": "Confessing sin to God and a brother, with accountability"
+  },
+  {
+   "topic": "Friendships and Boundaries",
+   "start": 1990,
+   "end": 2276,
+   "note": "Setting a boundary against workplace gossip and shifting culture"
+  }
+ ]
+}

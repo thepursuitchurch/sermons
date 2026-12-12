@@ -1,0 +1,25 @@
+/* The Pursuit Church: touches on top of the "midnight" theme. */
+
+/* Dark everywhere, including the browser's own form controls and scrollbars. */
+:root { color-scheme: dark; }
+
+/* A warm glow behind the header, and a gold line under it like the shield's edge. */
+.band {
+  background: radial-gradient(ellipse 80% 120% at 50% -30%, #3a3113 0%, #0d0b05 45%, #000 75%);
+  border-bottom: 1px solid #e9cf6b66;
+}
+.wordmark { color: #fdf29f; letter-spacing: 0.18em; }
+.band nav a:hover { color: #fdf29f; }
+
+/* Headings in the logo's pale gold. */
+h1 { color: #fdf29f; letter-spacing: 0.02em; }
+h2 { color: #e9cf6b; }
+
+/* The search box sits dark on the header instead of white. */
+#q { background: #131210; color: #f1eee4; border-color: #e9cf6b55; }
+#q::placeholder { color: #8f8a7c; }
+
+/* Cards lift and glow gold on hover. */
+.card { transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease; }
+.card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px #e9cf6b22; }
+.card-title { font-family: var(--display); font-size: 1rem; letter-spacing: 0.01em; }
