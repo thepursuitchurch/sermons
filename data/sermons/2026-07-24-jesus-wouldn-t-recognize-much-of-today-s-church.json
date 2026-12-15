@@ -1,16 +1,59 @@
 {
  "id": "2026-07-24-jesus-wouldn-t-recognize-much-of-today-s-church",
- "guid": "EDh9ZWVUzFw",
  "title": "Jesus Wouldn't Recognize Much of Today's Church",
  "date": "2026-07-24",
- "published": "2026-07-25T00:17:42+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
+ "speaker": "James Hamby",
+ "topical": true,
+ "summary": "In this sermon, James warns that much of the modern church has drifted from the Word of God. He speaks to new Christians, mature Christians and church leaders, calling out cultural Christianity, church face, watered-down preaching and lives without fruit, and points to Jesus' words to the churches in Revelation 2. Listeners are called to repent, submit to the Holy Spirit, and humble themselves, pray and seek God as in 2 Chronicles 7:14.",
+ "topics": [
+  "Repentance",
+  "The Local Church"
+ ],
+ "sections": [
+  {"topic": "Following Jesus", "start": 197, "end": 586, "note": "Cultural Christianity, church face and surrendering to Jesus for healing"},
+  {"topic": "Spiritual Growth", "start": 586, "end": 821, "note": "Mature Christians should bear fruit, eat solid food and disciple others"},
+  {"topic": "Leadership", "start": 821, "end": 1213, "note": "Pastors and leaders called to preach the whole gospel and repentance"}
+ ],
  "duration": 1755,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=EDh9ZWVUzFw",
- "image": "https://i.ytimg.com/vi/EDh9ZWVUzFw/hqdefault.jpg",
- "youtube_id": "EDh9ZWVUzFw"
+ "published": "2026-07-25T00:17:42+00:00",
+ "transcript": {
+  "file": "transcripts/2026-07-24-jesus-wouldn-t-recognize-much-of-today-s-church.json",
+  "model": "large-v3-turbo",
+  "duration": 1755.22
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/EDh9ZWVUzFw/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "EDh9ZWVUzFw",
+   "url": "https://www.youtube.com/watch?v=EDh9ZWVUzFw",
+   "at": "2026-07-25T00:17:42+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:41:48+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:41:48+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:41:48+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:41:48+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:41:48+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:41:48+00:00"
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "speaker": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "topical": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:41:48+00:00"}
+ }
 }

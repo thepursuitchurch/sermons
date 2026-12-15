@@ -1,0 +1,4 @@
+# This church's settings for the tool `read-transcript`. Anything left out takes the tool's default.
+# `uv run kit tool read-transcript` shows every setting, what it means and what is in force.
+
+model = "claude-sonnet"

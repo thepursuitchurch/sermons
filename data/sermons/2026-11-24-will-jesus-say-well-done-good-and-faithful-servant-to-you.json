@@ -1,16 +1,57 @@
 {
  "id": "2026-11-24-will-jesus-say-well-done-good-and-faithful-servant-to-you",
- "guid": "kzKSoA2GhXU",
  "title": "Will Jesus Say \"Well Done, Good and Faithful Servant\" to You?",
  "date": "2026-11-24",
- "published": "2026-11-24T19:51:41+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
+ "speaker": "James Hamby",
+ "topical": true,
+ "summary": "In this sermon, James works through Jesus' words about the sheep and the goats and the parable of the talents to ask what it takes to hear \"well done, my good and faithful servant.\" He teaches that being a servant means putting others first and using our gifts, and that faith without works is dead. Listeners are called to obey the Word, serve others and walk in God's will.",
+ "topics": [
+  "Serving and Spiritual Gifts",
+  "Following Jesus"
+ ],
+ "sections": [
+  {"topic": "Grace", "start": 1021, "end": 1164, "note": "Salvation by grace through faith, and faith shown by works"}
+ ],
  "duration": 1631,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=kzKSoA2GhXU",
- "image": "https://i.ytimg.com/vi/kzKSoA2GhXU/hqdefault.jpg",
- "youtube_id": "kzKSoA2GhXU"
+ "published": "2026-11-24T19:51:41+00:00",
+ "transcript": {
+  "file": "transcripts/2026-11-24-will-jesus-say-well-done-good-and-faithful-servant-to-you.json",
+  "model": "large-v3-turbo",
+  "duration": 1631.34
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/kzKSoA2GhXU/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "kzKSoA2GhXU",
+   "url": "https://www.youtube.com/watch?v=kzKSoA2GhXU",
+   "at": "2026-11-24T19:51:41+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:41:48+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:41:48+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:41:48+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:41:48+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:41:48+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:41:48+00:00"
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "speaker": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "topical": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:41:48+00:00"}
+ }
 }

@@ -1,16 +1,61 @@
 {
  "id": "2026-06-05-starve-the-flesh-feed-the-spirit-6-biblical-habits-that-chan",
- "guid": "aoBbZqK_vOc",
  "title": "Starve the Flesh, Feed the Spirit | 6 Biblical Habits That Change Everything",
  "date": "2026-06-05",
- "published": "2026-06-05T21:28:44+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
+ "speaker": "James Hamby",
+ "topical": true,
+ "summary": "In this sermon, James teaches that every believer is in a war between flesh and spirit, and that the flesh grows when fed and weakens when starved. Drawing on Galatians 5 and other passages, he sets out habits including daily prayer, fasting, daily time in God's word, worship and godly relationships. Listeners are called to choose daily which voice to feed and to take one step at a time as the Spirit guides.",
+ "topics": [
+  "Spiritual Warfare",
+  "Spiritual Growth"
+ ],
+ "sections": [
+  {"topic": "Prayer", "start": 146, "end": 425, "note": "Daily prayer as dependence on God that weakens the flesh"},
+  {"topic": "Fasting", "start": 425, "end": 689, "note": "Fasting food to submit the flesh and expose idols"},
+  {"topic": "The Bible", "start": 689, "end": 968, "note": "Daily Scripture renews the mind and answers temptation"},
+  {"topic": "Worship", "start": 968, "end": 1259, "note": "Worship refocuses the heart upward and shrinks our problems"},
+  {"topic": "The Local Church", "start": 1259, "end": 1550, "note": "Godly relationships and fellowship keep believers burning"}
+ ],
  "duration": 1616,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=aoBbZqK_vOc",
- "image": "https://i.ytimg.com/vi/aoBbZqK_vOc/hqdefault.jpg",
- "youtube_id": "aoBbZqK_vOc"
+ "published": "2026-06-05T21:28:44+00:00",
+ "transcript": {
+  "file": "transcripts/2026-06-05-starve-the-flesh-feed-the-spirit-6-biblical-habits-that-chan.json",
+  "model": "large-v3-turbo",
+  "duration": 1615.51
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/aoBbZqK_vOc/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "aoBbZqK_vOc",
+   "url": "https://www.youtube.com/watch?v=aoBbZqK_vOc",
+   "at": "2026-06-05T21:28:44+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:41:48+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:41:48+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:41:48+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:41:48+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:41:48+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:41:48+00:00"
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "speaker": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "topical": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:41:48+00:00"}
+ }
 }

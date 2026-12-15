@@ -1,16 +1,56 @@
 {
  "id": "2026-09-25-what-does-the-bible-really-say-about-tithing",
- "guid": "r3m0lApsCJ4",
  "title": "What Does the Bible REALLY Say About Tithing?",
  "date": "2026-09-25",
- "published": "2026-09-26T00:53:14+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
+ "speaker": "James Hamby",
+ "topical": true,
+ "summary": "In this sermon on tithing, James explains that a tithe is an offering of money, time and service that acknowledges everything belongs to the Lord and resists the love of money. Drawing on Malachi 3, he shares his own experience of God's faithfulness in giving, and teaches that tithing includes giving God our first time and serving others quietly, not for show. He says tithes should support pastors, the church and the poor, and calls listeners to give faithfully.",
+ "topics": [
+  "Money and Generosity"
+ ],
+ "sections": [
+  {"topic": "Serving and Spiritual Gifts", "start": 535, "end": 705, "note": "Tithing time by serving others with no expectation of return"}
+ ],
  "duration": 994,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=r3m0lApsCJ4",
- "image": "https://i.ytimg.com/vi/r3m0lApsCJ4/hqdefault.jpg",
- "youtube_id": "r3m0lApsCJ4"
+ "published": "2026-09-26T00:53:14+00:00",
+ "transcript": {
+  "file": "transcripts/2026-09-25-what-does-the-bible-really-say-about-tithing.json",
+  "model": "large-v3-turbo",
+  "duration": 993.47
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/r3m0lApsCJ4/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "r3m0lApsCJ4",
+   "url": "https://www.youtube.com/watch?v=r3m0lApsCJ4",
+   "at": "2026-09-26T00:53:14+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:41:48+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:41:48+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:41:48+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:41:48+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:41:48+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:41:48+00:00"
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "speaker": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "topical": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:41:48+00:00"}
+ }
 }

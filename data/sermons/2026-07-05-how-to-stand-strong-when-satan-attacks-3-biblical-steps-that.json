@@ -1,16 +1,58 @@
 {
  "id": "2026-07-05-how-to-stand-strong-when-satan-attacks-3-biblical-steps-that",
- "guid": "z8PqieUNwcY",
  "title": "How to Stand Strong When Satan Attacks | 3 Biblical Steps That Work",
  "date": "2026-07-05",
- "published": "2026-07-05T23:50:36+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
+ "speaker": "James Hamby",
+ "passage": "1 Chronicles 14:8-17",
+ "summary": "In this sermon on 1 Chronicles 14, James shows that resistance often comes when we step forward for God, as it did when the Philistines attacked David right after he was anointed king. David sought the Lord, obeyed his directions exactly, destroyed the idols left behind, and asked again when the enemy returned. Listeners are called to seek God first, obey him, leave the old life behind and repeat, trusting that peace eventually comes.",
+ "topics": [
+  "Spiritual Warfare",
+  "Endurance"
+ ],
+ "sections": [
+  {"topic": "Prayer", "start": 273, "end": 396, "note": "Seeking the Lord first and asking him for direction"},
+  {"topic": "Holiness", "start": 396, "end": 575, "note": "Leaving sin and old things behind after the victory"}
+ ],
  "duration": 1012,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=z8PqieUNwcY",
- "image": "https://i.ytimg.com/vi/z8PqieUNwcY/hqdefault.jpg",
- "youtube_id": "z8PqieUNwcY"
+ "published": "2026-07-05T23:50:36+00:00",
+ "transcript": {
+  "file": "transcripts/2026-07-05-how-to-stand-strong-when-satan-attacks-3-biblical-steps-that.json",
+  "model": "large-v3-turbo",
+  "duration": 1011.86
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/z8PqieUNwcY/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "z8PqieUNwcY",
+   "url": "https://www.youtube.com/watch?v=z8PqieUNwcY",
+   "at": "2026-07-05T23:50:36+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:41:48+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:41:48+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:41:48+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:41:48+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:41:48+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:41:48+00:00"
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "speaker": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "passage": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:41:48+00:00"}
+ }
 }

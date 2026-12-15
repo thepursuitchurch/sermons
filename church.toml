@@ -1,26 +1,17 @@
-# Settings for The Pursuit Church's sermon archive.
+# This church's settings: who the church is, and how its pages and pictures look.
+# Keys marked "required" must be set. Any other key can be left out to use its default.
+#
+# Each tool has its own settings in config/<tool>.toml. `uv run kit tools` lists the
+# tools, and docs/settings.md explains both files.
 
-schema = 1
+# Version of this file's layout. Do not change it by hand.
+schema = 2
 
 [church]
 name = "The Pursuit Church"
 location = ""
 url = ""
 timezone = "America/Chicago"
-
-[weekly]
-# Who finds, transcribes and summarizes new sermons each week:
-#   "actions"  GitHub does it on a schedule.
-#   "agent"    An AI agent, or a person, does the work and pushes the results. GitHub only
-#              rebuilds the site when something is pushed.
-# This site's sermons come from YouTube, which refuses video requests from GitHub's servers,
-# so the work is done elsewhere and pushed.
-run_by = "agent"
-
-[site]
-title = "The Pursuit Church Sermons"
-# Public address of the site.
-url = "https://thepursuitchurch.github.io/sermons"
 
 [branding]
 wordmark_bold = "The Pursuit"
@@ -39,20 +30,3 @@ stylesheet = "custom.css"
 sermon_list = "cards"
 width = "wide"
 logo_height = "2.6rem"
-
-[source]
-type = "youtube"
-playlist = "PLZ2Jz8reqsJx9ZHCdwHuTA4zqzcMwAR13"
-# listen_label and listen_url default to "YouTube" and the playlist page.
-# Every sermon in the playlist is preached by James Hamby.
-speaker = "James Hamby"
-
-[bible.link]
-# No link out to another translation.
-url = ""
-
-[inference]
-# Summaries are written by a coding agent from prompt files (no API key). The model name
-# is the label saved with each summary.
-provider = "agent"
-model = "claude-sonnet"

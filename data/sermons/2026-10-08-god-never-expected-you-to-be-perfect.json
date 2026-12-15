@@ -1,16 +1,58 @@
 {
  "id": "2026-10-08-god-never-expected-you-to-be-perfect",
- "guid": "KKQ6GQJNmGs",
  "title": "God Never Expected You to Be Perfect",
  "date": "2026-10-08",
- "published": "2026-10-08T23:30:03+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
+ "speaker": "James Hamby",
+ "topical": true,
+ "summary": "In this sermon, James teaches that no one can be perfect because only Jesus lived up to God's standard, and that we are covered by grace through his death. Looking at Judas and Peter in Matthew 26, he shows Jesus meeting their failures with presence rather than rejection, and he distinguishes shame, which is not from God, from conviction. Listeners are urged to stop beating themselves up when they slip and to seek God's presence for its own sake.",
+ "topics": [
+  "Grace",
+  "Assurance of Salvation"
+ ],
+ "sections": [
+  {"topic": "Sin and Temptation", "start": 458, "end": 618, "note": "Shame versus conviction, Eden, and Paul's struggle with sin"},
+  {"topic": "Seeking God", "start": 809, "end": 929, "note": "Seeking God's presence for its own sake, not for use"}
+ ],
  "duration": 1079,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=KKQ6GQJNmGs",
- "image": "https://i.ytimg.com/vi/KKQ6GQJNmGs/hqdefault.jpg",
- "youtube_id": "KKQ6GQJNmGs"
+ "published": "2026-10-08T23:30:03+00:00",
+ "transcript": {
+  "file": "transcripts/2026-10-08-god-never-expected-you-to-be-perfect.json",
+  "model": "large-v3-turbo",
+  "duration": 1078.85
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/KKQ6GQJNmGs/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "KKQ6GQJNmGs",
+   "url": "https://www.youtube.com/watch?v=KKQ6GQJNmGs",
+   "at": "2026-10-08T23:30:03+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:41:48+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:41:48+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:41:48+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:41:48+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:41:48+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:41:48+00:00"
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "speaker": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "topical": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:41:48+00:00"}
+ }
 }

@@ -1,16 +1,58 @@
 {
  "id": "2026-06-03-8-signs-you-re-exactly-where-god-wants-you-to-be-the-pursuit",
- "guid": "5_VGygrqBXE",
- "title": "8 Signs You're Exactly Where God Wants You To Be // The Pursuit Ep. 3",
+ "title": "8 Signs You're Exactly Where God Wants You To Be",
  "date": "2026-06-03",
- "published": "2026-06-03T11:30:10+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
+ "speaker": "James Hamby",
+ "topical": true,
+ "summary": "In this sermon, James gives eight signs that someone is walking God's narrow path, starting from Matthew 7:13-14. He describes pruning, shifting relationships, changed desires, peace in chaos, conviction, confirmed direction, being stretched and lasting fruit. Listeners are called to follow Jesus rather than only believe in him, and to ask which sign speaks to their life now.",
+ "topics": [
+  "Following Jesus",
+  "Spiritual Growth"
+ ],
+ "sections": [
+  {"topic": "Anxiety and Peace", "start": 646, "end": 873, "note": "God's peace is his presence in trouble, not stability"},
+  {"topic": "Repentance", "start": 1003, "end": 1140, "note": "Conviction is evidence of life; respond rather than harden"}
+ ],
  "duration": 1655,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=5_VGygrqBXE",
- "image": "https://i.ytimg.com/vi/5_VGygrqBXE/hqdefault.jpg",
- "youtube_id": "5_VGygrqBXE"
+ "published": "2026-06-03T11:30:10+00:00",
+ "transcript": {
+  "file": "transcripts/2026-06-03-8-signs-you-re-exactly-where-god-wants-you-to-be-the-pursuit.json",
+  "model": "large-v3-turbo",
+  "duration": 1654.79
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/5_VGygrqBXE/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "5_VGygrqBXE",
+   "url": "https://www.youtube.com/watch?v=5_VGygrqBXE",
+   "at": "2026-06-03T11:30:10+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:41:48+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:41:48+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:41:48+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:41:48+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:41:48+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:41:48+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet", "was": "8 Signs You're Exactly Where God Wants You To Be // The Pursuit Ep. 3"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "speaker": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "topical": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:41:48+00:00"}
+ }
 }

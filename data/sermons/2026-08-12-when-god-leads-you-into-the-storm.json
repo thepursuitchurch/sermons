@@ -1,16 +1,57 @@
 {
  "id": "2026-08-12-when-god-leads-you-into-the-storm",
- "guid": "ekJZnEU8Spc",
  "title": "When God Leads You Into the Storm",
  "date": "2026-08-12",
- "published": "2026-08-12T20:44:50+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
+ "speaker": "James Hamby",
+ "topical": true,
+ "summary": "In this sermon on Mark 4 and Matthew 14, James shares three times a daily reading of Mark 4 came before a hard day, then shows that Jesus led his disciples into the storm on purpose and was with them in the boat. Looking at Peter walking on the water, he shows that Jesus catches those who start to sink. Listeners are encouraged to trust Jesus, spend time with him and cry out to him in the storm.",
+ "topics": [
+  "Suffering and Trials",
+  "Spiritual Growth"
+ ],
+ "sections": [
+  {"topic": "God's Sovereignty", "start": 456, "end": 612, "note": "Jesus led the disciples into the storm on purpose"}
+ ],
  "duration": 1167,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=ekJZnEU8Spc",
- "image": "https://i.ytimg.com/vi/ekJZnEU8Spc/hqdefault.jpg",
- "youtube_id": "ekJZnEU8Spc"
+ "published": "2026-08-12T20:44:50+00:00",
+ "transcript": {
+  "file": "transcripts/2026-08-12-when-god-leads-you-into-the-storm.json",
+  "model": "large-v3-turbo",
+  "duration": 1167.42
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/ekJZnEU8Spc/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "ekJZnEU8Spc",
+   "url": "https://www.youtube.com/watch?v=ekJZnEU8Spc",
+   "at": "2026-08-12T20:44:50+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:41:48+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:41:48+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:41:48+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:41:48+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:41:48+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:41:48+00:00"
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "speaker": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:41:48+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "topical": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:41:48+00:00", "model": "claude-sonnet"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:41:48+00:00"}
+ }
 }
